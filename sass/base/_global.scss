@@ -1,0 +1,33 @@
+section{
+    margin:  5rem 0;
+}
+.mt-10{
+    margin-top: 2rem;
+}
+.uppercase{
+    text-transform: uppercase;
+    margin-block: 3rem;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: end ;
+}
+body{
+    scroll-behavior: smooth;
+}
+html{
+    font-size: 100%;
+   @include responed(laptop){
+    font-size: 80%;
+    
+   }
+   @include responed(tab){
+    font-size: 70%;
+
+   }
+   @include responed(phone){
+    font-size: 60%;
+
+   }
+}

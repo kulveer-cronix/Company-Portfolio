@@ -1,0 +1,40 @@
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+    @include responed(phone){
+    padding: 2rem;
+  }
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(33.4rem,auto));
+    gap: 30px;
+    align-items: center;
+    
+}
+.grid-5{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(12.2rem,auto));
+    gap: 20px;
+    
+}
+.grid-3{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(22.1rem,auto));
+    // gap: 20px;
+
+    
+}
+.grid-4{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(15.1rem,auto));
+    // gap: 20px;
+    
+}
+.portfolio{
+   .gift.grid-3{
+     grid-template-columns: repeat(auto-fit,minmax(22.1rem,auto));
+ 
+
+    }
+}

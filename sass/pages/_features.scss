@@ -1,0 +1,144 @@
+.features{
+    // padding-block: 5rem 0;
+    &-text{
+        
+        @include responed(phone){
+            order: 2;
+            margin-top: 13rem;
+        }
+       &-2{
+        @include responed(phone){
+            order: 1;
+            margin-top: 0;
+        }
+       }
+    }
+    p{
+        margin: 1rem 0;
+    }
+    ul{
+    li{
+        display: flex;
+        align-items: center;
+        img{
+            margin-right:.5rem ;
+            margin-bottom: 2px;
+            width: 32;
+        }
+        p{
+            font-size: .8rem;
+        }
+    }    
+    }
+    &-imgs{
+      @include responed(phone){
+         order: 1;
+         margin-top: 15rem;
+      }
+        position: relative;
+        img{
+            position: absolute;
+        }
+        .img-1{
+                 bottom: 5rem;
+    z-index: 10;
+    left: 30%;
+    transform: translatex(-60%);
+    width: 8rem;
+}
+        
+        .img-2{
+            z-index: 5;
+            top: 50%;
+            left: 50%;
+            width: 28rem;
+            transform: translate(-50%,-50%);
+
+        }
+        .img-3{
+          z-index: 3;
+    bottom: -8rem;
+    left: 0%;
+      width: 28rem;
+        }
+        .img-4{
+              bottom: 8rem;
+    right: 8rem;
+    z-index: 4;
+    width: 18rem;
+        }
+        .img-5{
+                top: 4rem;
+    z-index: 3;
+width: 13rem;
+        }
+        .img-6{
+        top: -3rem;
+    left: 50%;
+    width: 22rem;
+    transform: translateX(-50%);
+    z-index: 2;
+
+        }
+    }
+
+
+    &-cards{
+        @include responed(phone){
+            order: 2;
+        }
+      
+            height: 14rem;
+       
+        display: flex;
+        width: 100%;
+        
+        justify-content: space-around;
+        align-items: end;
+        // @include responed(phone){
+        //     flex-direction: column;
+        // }
+      
+    }
+    &-card{
+        
+        // width: 270px;
+        display: inline-block;
+        position: relative;
+        bottom: 0;
+        border: 1px solid $light_border-color;
+        padding: 2.5rem 2rem;
+        cursor: pointer;
+       
+    .img{
+        background-color: $orange-bg;
+        border-radius: 50%;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        display: inline-block;
+        position: absolute;
+        transform: translateY(60px);
+        opacity: 0;
+        transition: .6s all ease-in-out;
+
+    }
+    &:hover .img{
+        position: relative;
+        transform: translateY(0px);
+        opacity: 1;
+    }
+    &:hover{
+        background-color: $text-light;
+        border: $light_bg;
+
+    }
+  
+    }
+    &-text{
+        padding-block: 2rem;
+        p{
+            width: 80%;
+            padding-block: 1rem;
+        }
+    }
+}

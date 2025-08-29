@@ -1,0 +1,65 @@
+.help{
+    margin: 5rem auto;
+    background-color: $orange-bg;
+    position: relative;
+    color: $text-light;
+    &-text{
+        padding: 6rem 3rem 2.5rem;
+        h2{
+            color: $text-light;
+        }
+    }
+    &-img{
+        position: relative;
+        margin-block: 15rem;
+        img{
+            position: absolute;
+
+
+        }
+        .img-1{
+            top: 50%;
+            left: 50%;
+            width: 25rem;
+            transform: translate(-50%, -50%);
+        }
+        .img-2{
+            // top: 4%;
+            right: 20%;
+            width: 14rem;
+            padding-top: 3rem ;
+        background-color: #F7CC47;    
+        border-top-left-radius: 15rem;
+        border-top-right-radius: 15rem;
+        bottom: -5rem;
+        
+        }
+        .img-3{
+    top: -10rem;
+    left: 8rem;
+    width: 6rem;
+        }
+        .img-4{
+            top: -12.2rem;
+    left: 6rem;
+    z-index: 6;
+    width: 2rem;
+
+        }
+        .img-5{
+top: -15rem;
+    left: 3rem;
+    width: 8rem;
+        }
+        .img-6{
+        top: -3.5rem;
+    left: 3rem;
+    width: 14rem;
+        }
+        .img-7{
+    top: 4.5rem;
+    right: 18rem;
+        }
+
+    }
+}

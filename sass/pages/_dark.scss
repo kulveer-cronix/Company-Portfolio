@@ -1,0 +1,223 @@
+.dark{
+    padding-block: 2rem;
+    text-align: center;
+    h2{
+        color: $light_bg;
+    }
+    .work-list{
+        display: flex;
+        justify-content: center;
+        // overflow: hidden;
+        li{
+            padding: 1rem 2rem;
+            @include responed(phone){
+                padding: .5rem 1rem;
+            }
+
+       p{
+            color: grey;
+
+              }
+              .active{
+                color: $light_bg;
+              }
+        }
+    }
+    .img-cards{
+        margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      text-align: start;
+      
+
+       gap: 30px;
+       .img{
+        position: relative;
+        img{
+            width: 100%;
+          
+        }
+       }
+    }
+    
+}
+.gift{
+    width: 90%;
+   grid-template-columns: repeat(auto-fit, minmax(23.5rem, auto));
+    position: relative;
+    margin-block: 5rem;
+  
+   align-items: end;
+   background-color: $light_bg;
+  
+   &-text{
+
+    text-align: start;
+    margin-left: 2rem;
+    margin-top: 6rem;
+    padding-bottom: 2rem;
+    position: relative;
+    
+    .img{
+     bottom: 1rem;
+     left: 10%;          
+        img{
+           position: absolute;
+    top: -45%;
+    width: 7rem;
+    
+    left: 25%;
+    transform: translate(-50%, -50%);
+    &:last-child{
+        width: 1.5rem;
+    }
+        }
+        
+    }
+   }
+   &-menu{
+    position: relative;
+    img{
+width: 25rem;
+            position: absolute;
+    bottom: 0%;
+    @include responed(phone){
+        position: relative;
+        margin: 0 auto;
+    }
+    }
+   }
+   &-img{
+   position: relative;
+    img{
+      position: absolute;
+    right: 2%;
+    bottom: 0;
+    width: 15rem;
+    @include responed(phone){
+        position: relative;
+             left: 50%;
+             transform: translateX(-50%);
+    }
+    }
+   }
+}
+.grid-3{
+    gap: 20px;
+    text-align: start;
+
+    .text-card{
+        padding: 1.5rem 2.5rem;
+        color: $light_bg;
+        border: 1px solid grey;
+        &-main{
+            border-bottom: 1px solid gray;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+
+            .date{
+                display: flex;
+                margin-bottom: 1.4rem;
+            
+                span{
+                    font-size: 5rem;
+                    font-weight: 900;
+                    margin-right:1rem ;
+                }
+                p{
+                    font-size: 1.3rem;
+                    font-family: 600;
+                    line-height: 1.4;
+                }
+
+            }
+        }
+        &-sub{
+            margin-top: 2rem;
+            h3{
+                font: 2.5rem;
+            }
+            p{
+                margin-block: 1.8rem;
+                line-height: 1.9;
+            }
+        }
+    }
+}
+.team{
+    text-align: start;
+    .grid-4{
+        margin-top: 2rem;
+        gap: 30px;
+    //    position: relative;
+    //    display: flex;
+       height: 100% ;
+       width: 100%;
+    }
+    .card{
+        width: 17rem;
+        .img{
+            height: 17rem;
+            
+            border:0.5px solid $light_border-color;
+            width: 100%;
+            display: flex;
+            img{
+                width: 100%;
+                height: 90%;
+                
+    object-fit: contain;
+    margin: 0 auto;
+    display: flex;
+  align-self: flex-end;
+  
+            }
+
+        }
+    }
+}
+.words
+{
+    text-align: start;
+    .grid{
+        gap: 3rem;
+    }
+    .founder-img{
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        width: 98%;
+        background-image: url('../../img/Bitmap29.png') ;
+        background-position: center;
+        background-size: cover;
+        img{
+            margin-top: 30px;
+            width: 80%;
+        }
+    } 
+    .founder-words{
+        .main-p{
+            margin-top: 0;
+        }
+        padding-left: 3rem;
+        @include responed(phone){
+            padding: 0;
+        }
+        h2{
+            width: 100%;
+           line-height: 1.3;
+        }
+        h3{
+            color: $light_bg;
+            margin-top: .5rem;
+
+        }
+       h3+p{
+            color: $light_bg;
+            font-size: .9rem;
+            margin-top: .3rem;
+            font-weight: 100;
+        }
+
+    }
+   }

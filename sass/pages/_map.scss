@@ -1,0 +1,83 @@
+.newsletter{
+    .container{
+        padding: 2rem 0;
+        border-top: 1px solid $light_border-color;
+       .newsletter-heading{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @include responed(phone){
+            flex-direction: column;
+        }
+       
+        
+       }
+       
+       .input{
+      width: 30rem;
+      @include responed(phone){
+           width: 95%;
+        }
+         input{
+            padding: 15px 20px;
+            padding-right: 50px;
+            border: 0;
+            width: 60%;
+            outline: 0;
+         }
+       }
+    }
+    .map{
+        position: relative;
+        .form{
+            width:25rem;
+            position: absolute;
+            background-color: $text-light;
+            padding: 3.5rem 3rem;
+            border-radius: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 10%;
+            @include responed(phone){
+                position: relative;
+                margin: 0 auto;
+                left: 0;
+                  transform: translateY(-10%);
+            }
+        
+            h3{
+                margin-bottom: 1.5rem;
+            }
+            .input-form{
+                margin: 1.3rem 0;
+                input{
+                    border: 1px solid $light_border-color;
+                    padding: .8rem .5rem;
+                    width: 100%;
+                    &:focus{
+                        border: 1px solid $orange-bg;
+                        outline: 0;
+                    }
+                }
+                textarea{
+                      border: 1px solid $light_border-color;
+                    padding: .8rem .5rem;
+                    height: 5rem;
+                    width: 100%;
+                     &:focus{
+                        border: 1px solid $orange-bg;
+                        outline: 0;
+                    }
+                }
+            }
+        }
+        &-bg{
+            background: url(../../img/map.png) no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 40rem;
+            width: 100%;
+        }
+    }
+    
+}

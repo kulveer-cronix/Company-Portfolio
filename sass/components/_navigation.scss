@@ -1,0 +1,83 @@
+.nav{
+   
+  
+    position: fixed;
+    // top: -1.13rem;
+    padding: 10px 0;
+    @include responed(phone){
+        padding: 0;
+    }
+    z-index: 9999999;
+    flex-direction: row;
+    width: 100%;
+    animation-name: nav_bg;
+    animation-timeline: scroll(y);
+    .container{
+        display: flex;
+        justify-content: space-between;
+    }
+    &bar_brand{
+width: 9.5rem;
+// height: 48px;
+z-index: 45;
+flex-shrink: 0;
+    }
+    &-list{
+        display: flex;
+        width: 30%;
+        margin-top:1.12rem ;
+        
+        justify-content: space-between;
+        @include responed(phone){
+            flex-direction: column;
+            position: absolute;
+            transition: .6s all;
+            justify-content: initial;
+            padding-top: 10rem;
+            height: 100vh;
+            width: 100%;
+            background-color: $dark_bg;
+          top: -90rem;
+            left: 0;
+           li{
+            margin: 1rem 0;
+           }
+           &.active{
+              top: -2rem;
+           }
+
+        }
+       
+  
+    }
+    @include responed(phone){
+        .btn{
+            margin-left: 4rem;
+            z-index: 56;
+        }
+    }
+    .bx-menu{
+        z-index: 56;
+      
+        padding: 1rem 0;
+        display: none;
+        font-size: 2rem;
+        color: $text-light;
+        @include responed(phone){
+            display: block;
+        }
+
+    }
+    &-link{
+        color: $text-light;
+        padding: 0px 5px;
+        transition: all .5s;
+        @include responed(phone){
+            margin: 0 1rem;
+        }
+        &:hover{
+            padding-bottom: 4px;
+            border-bottom: 1px solid $orange-bg;
+        }
+    }
+}

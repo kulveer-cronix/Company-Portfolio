@@ -1,0 +1,15 @@
+.reel{
+    img{
+        width: 99%;
+        margin: 0 auto;
+    }
+    &-text{
+        margin-left: 3.5rem;
+        @include responed(phone){
+            margin: 0;
+        }
+        p{
+            margin-top: 1rem;
+        }
+    }
+}

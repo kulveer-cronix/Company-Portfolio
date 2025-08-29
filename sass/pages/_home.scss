@@ -1,0 +1,37 @@
+.brands-img {
+margin: 0 auto;
+padding-block: 5rem;
+position: relative;
+
+border-bottom: 1px solid $light_border-color;
+    img{
+       margin: 0 auto;
+       @include responed(phone){
+       &:last-child{
+       position: absolute;
+       left: 50%;
+       transform: translatex(-50%);
+       bottom: 10%;
+       }}
+        
+    }
+}
+
+.work{
+   
+    &-text-right{
+    
+        li{
+          
+            display: flex;  
+            align-items: center;    
+              
+            
+        }
+
+        li+li{
+margin-block: 20px;
+        }
+       
+    }
+}

@@ -1,0 +1,162 @@
+.btn{
+    padding: 1rem 2.5rem;
+    color: $text-light;
+    border: $text-light 2px solid;
+    border-radius: 2px;
+    display: inline-block;
+    height: fit-content;
+    transition: all .4s;
+    &:hover{
+        background-color: $orange-bg;
+        border-color: $orange-bg;
+    }
+    @include responed(phone){
+        margin-top: .5rem;
+    }
+}
+.btn-org{
+    margin-top: 2rem;
+ padding: 1.02rem 2.5rem;
+    display: inline-block;
+    color: $text-light;
+    border: $text-light 2px solid;
+    border-radius: 2px;
+       background-color: $orange-bg;
+        border-color: $orange-bg;
+    transition: all .4s;
+    &:hover{
+        background-color: transparent;
+        border-color: $text-light;
+    }
+}
+.btn-bo-no{
+    border: none !important;
+    &:hover{
+        border-color: 2px solid $orange-bg;
+    }
+}
+.about{
+    .btn{
+        display: inline-block;
+        background-color: $text-light;
+        color: $dark_bg;
+        box-shadow: 0 .2rem .5rem rgba($dark_bg, .2);
+        
+        margin-top: 1rem;
+        &:hover{
+            background-color: $orange-bg;
+        }
+
+    }
+
+}
+.work{
+    .btn{
+        color: $dark_bg;
+        border: none;
+        display: inline-block;
+        margin-top: .9rem;
+    }
+}
+.features-text{
+    .btn{
+        color: $dark_bg;
+        border: none;
+        display: inline-block;
+        margin-top: .9rem;
+    }
+}
+.services{
+    .btn{
+        display: inline-block;
+        background-color: $text-light;
+        color: $dark_bg;
+        box-shadow: 0 .2rem .5rem rgba($dark_bg, .2);
+        
+        margin-top: 1rem;
+        &:hover{
+            background-color: $orange-bg;
+        }
+
+    }
+    &-card{
+        .btn{
+            padding: 0;
+            background-color: transparent;
+            box-shadow:none;
+            border: none;
+            &:hover{
+                color: $orange-bg;
+                background-color: transparent;
+            }
+        }
+
+    }
+}
+.team{
+    .heading{
+        .arrow{
+            i{
+                color: $light_bg;
+                padding: 1rem ;
+                margin: .5rem;
+                border: 2px solid $light_border-color;
+                border-radius: 50%;
+                cursor: pointer;
+                transition: .4s all;
+                &:hover{
+                    background-color: $orange-bg;
+                    color: $dark_bg;
+                    border-color: $orange-bg;
+
+                }
+            }
+        }
+    }
+}
+.light{
+    .testimonials{
+        text-align: center;
+    }
+   .btn{
+    text-align: center;
+        display: inline-block;
+        background-color: $text-light;
+        color: $dark_bg;
+        box-shadow: 0 .2rem .5rem rgba($dark_bg, .2);
+        font-weight:700;
+        margin-top: 2rem;
+        &:hover{
+            background-color: $orange-bg;
+        }
+        
+    }
+    .btn-org:hover{
+        background-color: $orange-bg;
+        color: $dark_bg;
+        font-weight: 700;
+    }
+}
+.newsletter{
+    .btn{
+    text-align: center;
+        display: inline-block;
+        background-color: $text-light;
+        color: $dark_bg;
+        box-shadow: 0 .1rem .1rem rgba($dark_bg, .1);
+        font-weight:700;
+        margin-top: 2rem;
+        &:hover{
+            background-color: $orange-bg;
+        }
+        
+    }
+    .btn-org{
+        margin-top: 0rem;
+    } 
+    .btn-org:hover{
+        background-color: $orange-bg;
+        color: $dark_bg;
+        font-weight: 700;
+    }
+}

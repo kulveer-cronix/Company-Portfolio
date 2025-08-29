@@ -1,0 +1,99 @@
+.services{
+    &-img{
+           position: relative;
+    margin: 0 auto;
+    margin-left: 13rem;
+        @include responed(phone){
+            // margin-left: 0rem;
+            margin-block:9rem ;
+        }
+        img{
+            position: absolute;
+            width: fit-content;
+
+                object-fit: cover;
+        }
+        .img-1{
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            
+    width: 20rem;
+        
+        }
+        .img-2{
+                left: 1rem;
+    z-index: 4;
+    width: 13rem;
+    top: -1rem;
+    transform: translateY(-50%);
+        }
+        .img-3{
+         left: 8.4rem;
+    bottom: 2.4rem;
+    z-index: 2;
+    width: 6rem;
+        }
+        .img-4{
+            top: 0;
+            right: 30%;
+            width: 2.9rem;
+        }
+        .img-5{
+       left: 7rem;
+    top: 2rem;
+    width: 4rem;
+        }
+        .img-6{
+width: 10rem;
+right: 18%;
+bottom: -2rem;
+        }
+        .img-7{
+          width: 6rem;
+    top: 5rem;
+    left: 1rem;
+            // transform: translateX(-50%);
+        }
+        
+    }
+    &-text{
+        .partner{
+            margin-block: 1rem;
+           display: flex;
+           justify-content: space-between;
+           .partner-info{
+            width: 80%;
+            p{
+                font-size: .8rem;
+            }
+            h3{
+                font-weight: 400;
+                margin-top: .6rem;
+            }
+           }
+        }
+
+    }&-2{
+        margin-top: 6rem;
+
+    }
+    .grid-3{
+        gap: 0;
+        margin-top: 2rem;
+    }
+    &-card{
+        border: 1px solid $light_border-color;
+        padding: 2rem;
+        .img{
+            display: inline-block;
+            padding: 1rem;
+            background-color: $orange-bg;
+            border-radius: 50%;
+            margin: 1rem;
+        }
+        h3{
+            margin: 10px 0;
+        }
+    }
+}
